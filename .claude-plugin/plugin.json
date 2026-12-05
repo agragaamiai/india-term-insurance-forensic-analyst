@@ -1,0 +1,8 @@
+{
+  "name": "india-term-insurance-forensic-analyst",
+  "version": "1.2.0",
+  "description": "Buyer-side forensic review of Indian term life insurance policies: reads policy wordings, brochures, proposal forms and aggregator quotes; flags claim-rejection risks, disclosure pitfalls, discount-eligibility traps and nominee issues in plain English. Analysis only, not legal or financial advice.",
+  "keywords": ["insurance", "term-insurance", "india", "irdai", "life-insurance", "policy-review", "consumer"],
+  "author": { "name": "PolicySleuth" },
+  "license": "MIT"
+}
